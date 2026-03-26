@@ -1,0 +1,14 @@
+[theme]
+base = "dark"
+primaryColor = "#00e5cc"
+backgroundColor = "#030a0e"
+secondaryBackgroundColor = "#07161d"
+textColor = "#e8f4f0"
+font = "sans serif"
+
+[server]python server.py
+headless = true
+enableCORS = false
+
+[client]
+showErrorDetails = false
